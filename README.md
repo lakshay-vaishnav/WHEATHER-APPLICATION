@@ -3,4 +3,4 @@ A Python-based weather application that leverages Cloud AI to deliver intelligen
 🚀 Features :-
 a: Real-Time Data: Fetches current weather metrics globally.
 b:AI Insights: Generates natural language weather summaries,
-C: IT PREDICT ALSO HUMADITY, WIND AND MORE 
+C: It predict ,humidity, wind, and more.
